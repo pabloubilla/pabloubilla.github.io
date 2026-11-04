@@ -272,9 +272,7 @@ ul.task-list input[type="checkbox"] {
 .navbar {
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
-  background-color: color-mix(in srgb, var(--global-bg-color) 90%, transparent);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background-color: var(--global-bg-color);
 }
 
 .navbar .dropdown-menu {
@@ -317,20 +315,20 @@ ul.task-list input[type="checkbox"] {
   }
 
   .navbar-nav .nav-item .nav-link {
-    color: var(--global-text-color);
+    color: var(--global-text-color-light);
 
     &:hover {
-      color: var(--global-hover-color);
+      color: var(--global-text-color);
     }
   }
 
   .navbar-nav .nav-item.active > .nav-link {
     background-color: inherit;
-    font-weight: bolder;
+    font-weight: 600;
     color: var(--global-theme-color);
 
     &:hover {
-      color: var(--global-hover-color);
+      color: var(--global-theme-color);
     }
   }
 
@@ -1505,50 +1503,36 @@ Some extra stuff I added (and I don't know much about scss)
 
 
 .navbar-nav > .nav-item {
-  margin-left: 1.2rem;
+  margin-left: 1.75rem;
 
   &:first-child {
     margin-left: 0;
   }
 }
 
-
+// A plain, static label style for the nav items: small uppercase text,
+// no underline or sliding indicator — just a color/weight change on
+// hover and for the active page.
 .navbar .nav-link {
   position: relative;
   display: inline-block;
-  color: var(--global-text-color);
-  font-weight: 400;
-  letter-spacing: 0.8px;
+  color: var(--global-text-color-light);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
   padding-bottom: 4px;
   line-height: 1.5;
   min-height: 2.5rem; // prevents bounce on click
 }
 
-.navbar .nav-link::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  height: 2px;
-  width: 100%;
-  background-color: var(--global-theme-color);
-  transform: scaleX(0);
-  transform-origin: center;
-  pointer-events: none;
-}
-
-.navbar .nav-link:hover::after,
-.navbar .nav-item.active > .nav-link::after {
-  transform: scaleX(1);
-}
-
 .navbar .nav-link:hover {
-  color: var(--global-theme-color);
+  color: var(--global-text-color);
 }
 
 .navbar .nav-item.active > .nav-link {
   color: var(--global-theme-color);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 /* ----------------------------------------
