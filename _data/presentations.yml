@@ -1,0 +1,59 @@
+# Talks & posters, grouped by topic/project (the same work often gets
+# presented more than once). To add a new item:
+#   1. Drop the file into the /presentations/ folder.
+#   2. If it's about a topic that's already here, add an entry under that
+#      topic's "items" list. Otherwise, copy a whole topic block and edit it.
+# Fields: event (name shown), event_url (optional link to the conference/
+# workshop), location, date (YYYY-MM-DD, used for sorting), type (Talk /
+# Poster / Thesis Defense / ...), file (filename inside /presentations/).
+
+- topic: "Deep Learning Integration for Species Distribution Models"
+  items:
+    - event: "World Biodiversity Forum"
+      event_url: "https://worldbiodiversityforum.org"
+      location: "Davos, Switzerland"
+      date: 2026-06-14
+      type: Talk
+      file: pabloubilla-isdm-wbf.pptx
+    - event: "DeepSDM Day"
+      event_url: "https://eceo-epfl.github.io/deepsdm2026/"
+      location: "Sion, Switzerland"
+      date: 2026-06-12
+      type: Poster
+      file: poster-probai-deepsdm.svg
+    - event: "European Conference for Biodiversity Monitoring (BioMonWeek)"
+      event_url: "https://2026.biomonweek.eu/page/home/"
+      location: "Montpellier, France"
+      date: 2026-05-04
+      type: Talk
+      file: biomonweek.pptx
+    - event: "Rencontre CiSStats-RESSTE"
+      event_url: "https://cisstats2026.sciencesconf.org/?lang=en"
+      location: "Avignon, France"
+      date: 2026-02-02
+      type: Talk
+      file: cisstat-reeste.pdf
+
+- topic: "A Fast Ecological Inference Algorithm for the R×C Case"
+  items:
+    - event: "Workshop in Management Science"
+      event_url: "https://2025.msworkshop.cl"
+      location: "Pucón, Chile"
+      date: 2025-01-03
+      type: Poster
+      file: poster-ms-workshop.pdf
+    - event: "Operational Research Society Annual Conference (OR66)"
+      event_url: "https://theorsociety.com/ORS/Events/Past-Events/OR66.aspx"
+      location: "Bangor, UK"
+      date: 2024-09-12
+      type: Talk
+      file: OR66_Ecol_Inf.pdf
+
+- topic: "Outlier Detection for Multicandidate Elections With Demographic Groups"
+  items:
+    - event: "MSc Thesis Defense, Universidad de Chile"
+      event_url: "https://uchile.cl/postgrados/72949/gestion-de-operaciones"
+      location: "Santiago, Chile"
+      date: 2023-09-12
+      type: Thesis Defense
+      file: presentacion-tesis-uchile.pdf

@@ -4,8 +4,8 @@
 
 // Typography
 //
-// Editorial pairing: a serif for headings (warmth, a bit of personality)
-// and a clean humanist sans for body copy (readability at length).
+// One typeface (Inter) for both headings and body copy — clean and
+// consistent, with weight and size doing the work of distinguishing them.
 // A monospace is kept for code and a few small technical accents
 // (nav CV/search hints, CV date column, profile "more info" block).
 // Change the font stacks in one place: $font-family-heading /
@@ -186,7 +186,6 @@ ul.task-list input[type="checkbox"] {
   border: 1px solid var(--global-divider-color);
   border-radius: $radius-md;
   overflow: hidden;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
 
   .card-img {
     width: 100%;
@@ -199,11 +198,6 @@ ul.task-list input[type="checkbox"] {
 
   .card-body {
     padding: 1.25rem 1.25rem 1.25rem 1.25rem;
-  }
-
-  &:hover {
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
-    transform: translateY(-2px);
   }
 }
 
@@ -281,7 +275,6 @@ ul.task-list input[type="checkbox"] {
   background-color: color-mix(in srgb, var(--global-bg-color) 90%, transparent);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  transition: background-color 0.3s ease;
 }
 
 .navbar .dropdown-menu {
@@ -367,7 +360,6 @@ ul.task-list input[type="checkbox"] {
 
       i::before {
         color: var(--global-text-color);
-        transition-property: all 0.2s ease-in-out;
       }
 
       &:hover {
@@ -387,7 +379,6 @@ ul.task-list input[type="checkbox"] {
     background-color: var(--global-text-color);
     border-radius: 1px;
     margin-bottom: 4px;
-    transition: all 0.2s;
   }
 
   .top-bar {
@@ -521,7 +512,6 @@ ul.task-list input[type="checkbox"] {
       i::before {
         color: var(--global-text-color);
         font-size: 1em;
-        transition: transform 0.2s ease, color 0.2s ease;
         display: inline-block;
       }
 
@@ -530,7 +520,6 @@ ul.task-list input[type="checkbox"] {
 
         i::before {
           color: var(--global-theme-color);
-          transform: scale(1.2); // smooth zoom effect
         }
       }
     }
@@ -898,7 +887,6 @@ footer.sticky-bottom {
           padding-top: 0.25rem;
           padding-bottom: 0.25rem;
           margin-left: 0;
-          transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
 
           &:hover {
             color: var(--global-hover-text-color);
@@ -931,11 +919,6 @@ footer.sticky-bottom {
         max-height: 0px;
         overflow: hidden;
         text-align: justify;
-        transition-property: 0.15s ease;
-        -moz-transition: 0.15s ease;
-        -ms-transition: 0.15s ease;
-        -o-transition: 0.15s ease;
-        transition: all 0.15s ease;
 
         p {
           line-height: 1.4em;
@@ -951,11 +934,6 @@ footer.sticky-bottom {
 
       .hidden.open {
         max-height: 100em;
-        transition-property: 0.15s ease;
-        -moz-transition: 0.15s ease;
-        -ms-transition: 0.15s ease;
-        -o-transition: 0.15s ease;
-        transition: all 0.15s ease;
       }
 
       div.abstract.hidden {
@@ -1002,15 +980,6 @@ code {
   border-radius: 4px;
   padding: 3px 3px;
   font-family: $font-family-mono;
-}
-
-// Transitioning Themes
-html.transition,
-html.transition *,
-html.transition *:before,
-html.transition *:after {
-  transition: all 750ms !important;
-  transition-delay: 0 !important;
 }
 
 // Extra Markdown style (post Customization)
@@ -1553,7 +1522,6 @@ Some extra stuff I added (and I don't know much about scss)
   padding-bottom: 4px;
   line-height: 1.5;
   min-height: 2.5rem; // prevents bounce on click
-  transition: color 0.2s ease;
 }
 
 .navbar .nav-link::after {
@@ -1566,7 +1534,6 @@ Some extra stuff I added (and I don't know much about scss)
   background-color: var(--global-theme-color);
   transform: scaleX(0);
   transform-origin: center;
-  transition: transform 0.25s ease-out;
   pointer-events: none;
 }
 
@@ -1582,6 +1549,76 @@ Some extra stuff I added (and I don't know much about scss)
 .navbar .nav-item.active > .nav-link {
   color: var(--global-theme-color);
   font-weight: 500;
+}
+
+/* ----------------------------------------
+ * Simple list pages (e.g. Teaching, Presentations):
+ * a heading per section, with a plain bordered list of items underneath.
+ * Shared here so every such page stays visually consistent.
+ * ---------------------------------------- */
+
+// Spacing scale for these pages — stick to this set, don't introduce
+// one-off values: 0.25rem / 0.5rem / 0.75rem / 1.5rem / 2rem.
+
+.simple-section + .simple-section {
+  margin-top: 2rem;
+}
+
+.simple-section h3 {
+  margin: 0 0 0.75rem 0;
+}
+
+// Keep section headings plain text-colored even when linked (e.g. an
+// institution name), so Teaching and Presentations headings match.
+.simple-section h3 a {
+  color: var(--global-text-color);
+}
+
+.simple-section h3 a:hover {
+  color: var(--global-theme-color);
+}
+
+.simple-subhead {
+  font-weight: 600;
+  margin: 1.5rem 0 0.5rem 0;
+}
+
+.simple-section h3 + .simple-subhead {
+  margin-top: 0;
+}
+
+.simple-subhead-meta {
+  color: var(--global-text-color-light);
+  font-size: 0.875rem;
+}
+
+.simple-list {
+  list-style: none;
+  margin: 0.5rem 0 0 0;
+  padding: 0;
+}
+
+.simple-list li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.simple-list li:first-child {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+.simple-list.compact li {
+  padding: 0.5rem 0;
+}
+
+.simple-item-title {
+  font-weight: 600;
+}
+
+.simple-item-meta {
+  color: var(--global-text-color-light);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
 }
 
 

@@ -1,0 +1,119 @@
+# Teaching experience, grouped by institution. To add something new, copy a
+# whole institution block (or just one course line under "groups") and edit it.
+#
+# Per course fields (all optional except name/date):
+#   name    - course title
+#   context - programme/department shown after the name
+#   date    - term(s) taught, shown in parentheses
+#   url     - official course/module page, or its syllabus/program PDF
+#   slides_url - course materials/slides (e.g. a syllabus or lecture notes page)
+#   video_url  - recorded lectures (e.g. a YouTube playlist)
+#
+# Universidad de Chile course programs (syllabus PDFs): browse
+# https://ucampus.uchile.cl/m/fcfm_catalogo/?depto=19 (Industrial Engineering)
+# or depto=21 (Mathematical Engineering) — add &semestre=YYYYS (S = 1 Otoño /
+# 2 Primavera, e.g. 20211) to browse a past term, since course names/codes
+# change over the years (e.g. "Investigación de Operaciones" only shows up in
+# older semesters — it's now split across other courses). Find the course,
+# then right-click its "Programa" button and copy the link.
+
+- institution: "FRB-CESAB"
+  institution_url: "https://www.fondationbiodiversite.fr/en/presentation-du-cesab-de-la-frb/"
+  groups:
+    - role: Instructor
+      courses:
+        - name: "Introduction to Deep SDMs"
+          context: "AI for Ecologists: a toolkit"
+          date: "June 2026"
+          slides_url: "https://ai-ecol.github.io/chapters/day4_courses_pdf.html"
+
+- institution: "University College London"
+  institution_url: "https://www.ucl.ac.uk"
+  groups:
+    - role: "Postgraduate Teaching Assistant"
+      period: "2023–2024"
+      courses:
+        - name: "Financial Engineering"
+          context: "MSc Computational Finance"
+          date: "Fall 2023"
+          url: "https://www.ucl.ac.uk/module-catalogue/modules/financial-engineering-COMP0048"
+        - name: "Applied Computational Finance"
+          context: "MSc Computational Finance"
+          date: "Spring 2024"
+          url: "https://www.ucl.ac.uk/module-catalogue/modules/applied-computational-finance-COMP0041"
+
+- institution: "Universidad de Chile"
+  institution_url: "https://www.dii.uchile.cl"
+  groups:
+    - role: "Teaching Assistant"
+      period: "2020–2023"
+      courses:
+        - name: "Modelling and Optimization"
+          context: "Industrial Engineering"
+          date: "Fall 2020, 2023"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=245022"
+          video_url: "https://www.youtube.com/playlist?list=PLQ11juSTK7Kg"
+        - name: "Decisions Under Uncertainty"
+          context: "Industrial Engineering"
+          date: "Spring 2021, 2022"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=245106"
+        - name: "Game Theory and Strategy"
+          context: "Industrial Engineering"
+          date: "Spring 2021"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=245230"
+        - name: "Probabilities"
+          context: "Industrial Engineering"
+          date: "Fall 2021"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=245018"
+        - name: "Operations Research"
+          context: "Industrial Engineering"
+          date: "Fall 2021, Spring 2020"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=74033"
+    - role: "Exam Assistant"
+      period: "2019–2022"
+      courses:
+        - name: "Probabilities"
+          context: "Industrial Engineering"
+          date: "Fall 2022"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=245018"
+        - name: "Information Engineering"
+          context: "Industrial Engineering"
+          date: "Fall 2022"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=245234"
+        - name: "Modelling and Optimization"
+          context: "Industrial Engineering"
+          date: "Spring 2019"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=245022"
+        - name: "Introduction to Calculus"
+          context: "Mathematics Engineering"
+          date: "Fall 2020"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=242410"
+        - name: "Introduction to Algebra"
+          context: "Mathematics Engineering"
+          date: "Spring 2019"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=242422"
+        - name: "Probabilities and Statistics"
+          context: "Mathematics Engineering"
+          date: "Fall 2019"
+          url: "https://ucampus.uchile.cl/m/fcfm_catalogo/programa?bajar=1&id=258838"
+
+- institution: "Universidad Finis Terrae"
+  institution_url: "https://www.uft.cl"
+  groups:
+    - role: Instructor
+      period: "2023"
+      courses:
+        - name: "Stochastic Models"
+          context: "Industrial Engineering"
+          date: "Fall 2023"
+
+- institution: "Universidad Adolfo Ibáñez"
+  institution_url: "https://www.uai.cl"
+  groups:
+    - role: "Teaching Assistant"
+      period: "2021–2022"
+      courses:
+        - name: "Operations Research"
+          context: "Industrial Engineering"
+          date: "Spring 2021, Summer 2022"
+          video_url: "https://www.youtube.com/playlist?list=PLG5Kyt7lKrOtAK8SNmVb_PAxwTVWQdrLo"

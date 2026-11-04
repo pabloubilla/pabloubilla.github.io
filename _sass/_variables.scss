@@ -53,8 +53,8 @@ $radius-md: 10px !default;
 $radius-lg: 16px !default;
 
 // Typography
-$font-family-heading: "Fraunces", Georgia, serif;
 $font-family-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-heading: $font-family-body;
 $font-family-mono: "IBM Plex Mono", ui-monospace, monospace;
 
 // Font awesome location
