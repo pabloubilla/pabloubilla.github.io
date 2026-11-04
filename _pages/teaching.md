@@ -8,6 +8,8 @@ nav_order: 6
 ---
 
 
+Some of the tutorials I have made are uploaded [here](https://www.youtube.com/@pavlocastor/videos), which I'm yet to organize properly.
+
 
 <!-- <!--  -->
 <style>
