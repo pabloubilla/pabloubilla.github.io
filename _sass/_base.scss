@@ -410,6 +410,10 @@ ul.task-list input[type="checkbox"] {
 
 #light-toggle,
 #search-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.5rem; // matches .navbar .nav-link's min-height, for alignment
   padding: 0;
   border: 0;
   background-color: inherit;
@@ -1502,25 +1506,24 @@ Some extra stuff I added (and I don't know much about scss)
 // }
 
 
-.navbar-nav > .nav-item {
-  margin-left: 1.75rem;
+.navbar-nav > .nav-item,
+.navbar-nav > .toggle-container {
+  margin-left: 2.25rem;
 
   &:first-child {
     margin-left: 0;
   }
 }
 
-// A plain, static label style for the nav items: small uppercase text,
-// no underline or sliding indicator — just a color/weight change on
-// hover and for the active page.
+// A plain, static label style for the nav items: normal-case text in the
+// site's regular type, no underline or sliding indicator — just a
+// color/weight change on hover and for the active page.
 .navbar .nav-link {
   position: relative;
   display: inline-block;
   color: var(--global-text-color-light);
-  font-size: 0.8125rem;
+  font-size: 0.95rem;
   font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
   padding-bottom: 4px;
   line-height: 1.5;
   min-height: 2.5rem; // prevents bounce on click
