@@ -1,7 +1,3 @@
-fraunces-variable.woff2, fraunces-italic-variable.woff2
-  Fraunces by Undercase Type Foundry — SIL Open Font License 1.1
-  https://fonts.google.com/specimen/Fraunces
-
 inter-variable.woff2
   Inter by Rasmus Andersson — SIL Open Font License 1.1
   https://fonts.google.com/specimen/Inter

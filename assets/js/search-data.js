@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
+        },{id: "nav-presentations",
+          title: "Presentations",
+          description: "Talks and posters from conferences, seminars, and workshops.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/presentations/";
+          },
         },{id: "news-our-r-package-fastei-is-now-available-in-cran",
           title: 'Our R package fastei is now available in CRAN',
           description: "",
