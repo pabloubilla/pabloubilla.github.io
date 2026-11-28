@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: right
-  image: chile.jpg
+  image: prof_pic_1.jpg
   image_circular: false # crops the image to make it circular
 
   # more_info: Picture taken in Cascada de Tocoihue
